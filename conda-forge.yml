@@ -19,9 +19,8 @@ github:
 github_actions:
   upload_packages: false
 provider:
-  linux_aarch64: default
-  linux_ppc64le: default
-  osx_64: github_actions
+  linux_64: false
+  osx_64: false
 test: native_and_emulated
 workflow_settings:
   store_build_artifacts: true
