@@ -16,6 +16,8 @@ cxx_compiler:
 - clangxx
 cxx_compiler_version:
 - '22'
+fmt:
+- '12.1'
 imath:
 - 3.2.3
 libopenimageio:

@@ -48,6 +48,8 @@ requirements:
     # The hioOiio plugin links against OpenImageIO and Imath.
     - libopenimageio
     - imath
+    # OpenImageIO's public headers include fmt headers.
+    - fmt
     # Required by PXR_ENABLE_MATERIALX_SUPPORT (usdMtlx, hdMtlx), see
     # https://github.com/conda-forge/usd-exchange-feedstock/issues/13
     - libmaterialx
@@ -55,6 +57,9 @@ requirements:
     - jinja2
     - pyside6
     - pyopengl
+  ignore_run_exports:
+    from_package:
+      - fmt
   run:
     - python
     # Without tbb-devel, CMake's find_package(pxr REQUIRED) fails
