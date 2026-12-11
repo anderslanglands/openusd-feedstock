@@ -20,7 +20,7 @@ source:
       - remove_materialx_hardcoded_prefix.patch
 
 build:
-  number: 3
+  number: 4
   skip:
     - ppc64le
 
@@ -45,6 +45,9 @@ requirements:
     - glfw
     - tbb-devel
     - libopensubdiv
+    # The hioOiio plugin links against OpenImageIO and Imath.
+    - libopenimageio
+    - imath
     # Required by PXR_ENABLE_MATERIALX_SUPPORT (usdMtlx, hdMtlx), see
     # https://github.com/conda-forge/usd-exchange-feedstock/issues/13
     - libmaterialx
