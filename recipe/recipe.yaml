@@ -18,6 +18,8 @@ source:
       # Use the bundled plugin resources instead of a compiled-in absolute path.
       # Binary prefix replacement can introduce embedded NULs (issue #40).
       - remove_materialx_hardcoded_prefix.patch
+      - if: win
+        then: hioOiio-msvc-utf8.patch
 
 build:
   number: 4

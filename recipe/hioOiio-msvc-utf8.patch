@@ -1,0 +1,11 @@
+--- a/pxr/imaging/plugin/hioOiio/CMakeLists.txt
++++ b/pxr/imaging/plugin/hioOiio/CMakeLists.txt
+@@ -36,3 +36,8 @@
+     RESOURCE_FILES
+         plugInfo.json
+ )
++
++# The fmt headers used by OpenImageIO require UTF-8 with MSVC.
++if (MSVC AND TARGET hioOiio)
++    target_compile_options(hioOiio PRIVATE /utf-8)
++endif()
